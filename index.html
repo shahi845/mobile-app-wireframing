@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WireCraft Studio | Mobile App Wireframing & UX Design Thinking Suite</title>
+  <meta name="description" content="End-to-end mobile UX design thinking studio: conduct user research, craft personas & empathy maps, construct user flows, design low-fidelity mobile wireframes, and run clickable prototype simulations.">
+  
+  <!-- Modern Typography & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/wireframe-theme.css">
+</head>
+<body class="dark-theme">
+  
+  <!-- Global Application Header -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="brand-badge">
+        <div class="brand-logo-icon">📐</div>
+        <div class="brand-text">
+          <span class="brand-name">WireCraft <span class="brand-tag">Studio</span></span>
+          <span class="brand-sub">Mobile Wireframing & UX Thinking</span>
+        </div>
+      </div>
+
+      <div class="project-selector-wrapper">
+        <label for="project-select" class="project-label">Project:</label>
+        <div class="select-dropdown-container">
+          <select id="project-select" class="project-select" title="Switch or Create Project"></select>
+        </div>
+        <span class="save-status-indicator" id="save-status-indicator">✓ Saved</span>
+      </div>
+    </div>
+
+    <!-- Design Thinking Stage Navigation Bar -->
+    <nav class="stage-nav-bar">
+      <button class="stage-nav-btn active" data-tab="research" id="nav-tab-research">
+        <span class="step-num">1</span>
+        <span class="step-icon">🔬</span>
+        <span class="step-title">Research</span>
+      </button>
+      <button class="stage-nav-btn" data-tab="personas" id="nav-tab-personas">
+        <span class="step-num">2</span>
+        <span class="step-icon">👤</span>
+        <span class="step-title">Personas</span>
+      </button>
+      <button class="stage-nav-btn" data-tab="userflows" id="nav-tab-userflows">
+        <span class="step-num">3</span>
+        <span class="step-icon">🔀</span>
+        <span class="step-title">User Flows</span>
+      </button>
+      <button class="stage-nav-btn" data-tab="wireframes" id="nav-tab-wireframes">
+        <span class="step-num">4</span>
+        <span class="step-icon">📱</span>
+        <span class="step-title">Wireframes</span>
+      </button>
+      <button class="stage-nav-btn" data-tab="prototype" id="nav-tab-prototype">
+        <span class="step-num">5</span>
+        <span class="step-icon">⚡️</span>
+        <span class="step-title">Prototype</span>
+      </button>
+      <button class="stage-nav-btn" data-tab="casestudy" id="nav-tab-casestudy">
+        <span class="step-num">6</span>
+        <span class="step-icon">📄</span>
+        <span class="step-title">Case Study</span>
+      </button>
+    </nav>
+
+    <!-- Header Actions -->
+    <div class="header-right">
+      <button class="btn-icon-square" id="btn-import-project" title="Import Project JSON">📥</button>
+      <input type="file" id="import-json-input" accept=".json" style="display: none;">
+      <button class="btn-icon-square" id="btn-reset-defaults" title="Reset Sample Templates">🔄</button>
+      <button class="btn-icon-square" id="theme-toggle-btn" title="Toggle Dark / Light Theme">☀️</button>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Workspace Viewport -->
+  <main class="main-viewport" id="main-content">
+    <!-- Rendered dynamically by JavaScript modules -->
+  </main>
+
+  <!-- Application Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
